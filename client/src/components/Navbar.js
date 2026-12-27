@@ -12,7 +12,6 @@ import { useNavigate, useHistory } from "react-router-dom";
 import { CiChat1 } from "react-icons/ci";
 import { CgProfile } from "react-icons/cg";
 import Logo from "../assets/Cybersec_Art/logo.png";
-import { AiOutlineTeam } from "react-icons/ai";
 import { UserContext, backendUrl } from "../App";
 
 
@@ -71,8 +70,6 @@ const Navbar = () => {
           <img onClick={() => navigate("/")} src={Logo} className="cursor-pointer h-16 p-2" alt="Logo" />
         </li>
         <div className="hidden md:flex gap-2 items-center">
-          <li onClick={() => navigate("/team")} className="p-2 cursor-pointer">Team</li>
-          <li onClick={() => navigate("/about-us")} className="p-2 cursor-pointer">About us</li>
           <li onClick={() => navigate("/events")} className="p-2 cursor-pointer">Events</li>
           <li className="p-2 cursor-pointer"><a href="https://discord.gg/46w4C6ApzF" target="_blank">Discord</a></li>
         </div>
@@ -86,8 +83,6 @@ const Navbar = () => {
           </button>
           {show && (
             <ul className="flex flex-col items-end text-center bg-transparent">
-              <li onClick={() => navigate("/team")} className="p-2 cursor-pointer">Team</li>
-              <li onClick={() => navigate("/about-us")} className="p-2 cursor-pointer">About us</li>
               {Object.keys(user).length > 0 && (
                 <li onClick={() => navigate("/events")} className="p-2 cursor-pointer">Events</li>
               )}
